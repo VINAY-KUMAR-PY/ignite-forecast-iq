@@ -1,0 +1,1281 @@
+{
+  "captured_at_utc": "20261208T143749Z",
+  "source": "gemini",
+  "model": "gemini-2.5-flash",
+  "schema": "backend.schemas.InsightsResponse",
+  "redaction": "GEMINI_API_KEY and Google API key patterns are redacted before writing.",
+  "prompt_sha256": "3640199307e4472a5ea4c9ef3179e6045c71610319b06c9253c40d5a3fa5d1f4",
+  "request_summary": {
+    "totalRevenue": 4170596.49,
+    "totalSpend": 1027759.35,
+    "avgRoas": 4.058,
+    "forecast30dRevenue": 474553.84,
+    "revenueTrendPct": -1.2,
+    "spendTrendPct": -0.74,
+    "roasTrendPct": -0.47,
+    "channels": [
+      {
+        "name": "Google Ads",
+        "spend": 506509.93,
+        "revenue": 2329653.06,
+        "roas": 4.5994,
+        "sharePct": 49.28,
+        "clicks": 1001164.0,
+        "impressions": 32688030.0,
+        "conversions": 47253.0
+      },
+      {
+        "name": "Meta Ads",
+        "spend": 407727.88,
+        "revenue": 1223307.9,
+        "roas": 3.0003,
+        "sharePct": 39.67,
+        "clicks": 823218.0,
+        "impressions": 26522881.0,
+        "conversions": 38393.0
+      },
+      {
+        "name": "Microsoft Ads",
+        "spend": 113521.54,
+        "revenue": 617635.53,
+        "roas": 5.4407,
+        "sharePct": 11.05,
+        "clicks": 229237.0,
+        "impressions": 7412507.0,
+        "conversions": 10888.0
+      }
+    ],
+    "topCampaigns": [
+      {
+        "name": "Shopping Best Sellers",
+        "channel": "Google Ads",
+        "revenue": 823638.46,
+        "spend": 192494.68,
+        "roas": 4.2788
+      },
+      {
+        "name": "Brand Search",
+        "channel": "Google Ads",
+        "revenue": 774143.68,
+        "spend": 144285.42,
+        "roas": 5.3654
+      },
+      {
+        "name": "Generic Search",
+        "channel": "Google Ads",
+        "revenue": 731870.92,
+        "spend": 169729.83,
+        "roas": 4.312
+      },
+      {
+        "name": "Advantage Shopping",
+        "channel": "Meta Ads",
+        "revenue": 458867.39,
+        "spend": 152588.95,
+        "roas": 3.0072
+      },
+      {
+        "name": "Cart Retargeting",
+        "channel": "Meta Ads",
+        "revenue": 409842.52,
+        "spend": 137061.64,
+        "roas": 2.9902
+      }
+    ],
+    "bottomCampaigns": [
+      {
+        "name": "Cart Retargeting",
+        "channel": "Meta Ads",
+        "revenue": 409842.52,
+        "spend": 137061.64,
+        "roas": 2.9902
+      },
+      {
+        "name": "Lookalike Prospecting",
+        "channel": "Meta Ads",
+        "revenue": 354597.99,
+        "spend": 118077.29,
+        "roas": 3.0031
+      },
+      {
+        "name": "Advantage Shopping",
+        "channel": "Meta Ads",
+        "revenue": 458867.39,
+        "spend": 152588.95,
+        "roas": 3.0072
+      },
+      {
+        "name": "Shopping Best Sellers",
+        "channel": "Google Ads",
+        "revenue": 823638.46,
+        "spend": 192494.68,
+        "roas": 4.2788
+      },
+      {
+        "name": "Generic Search",
+        "channel": "Google Ads",
+        "revenue": 731870.92,
+        "spend": 169729.83,
+        "roas": 4.312
+      }
+    ],
+    "anomalies": [
+      {
+        "date": "2026-06-11",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 4.1157,
+        "expected": 4.6523,
+        "z_score": -2.51,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2026-06-08",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 3.3078,
+        "expected": 2.9436,
+        "z_score": 2.55,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-05-29",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 3.2913,
+        "expected": 2.938,
+        "z_score": 2.78,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-05-16",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 5.2018,
+        "expected": 4.6501,
+        "z_score": 2.57,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-05-11",
+        "channel": "Microsoft Ads",
+        "metric": "roas",
+        "actual": 6.1955,
+        "expected": 5.3923,
+        "z_score": 3.1,
+        "severity": "warning",
+        "description": "ROAS on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-05-10",
+        "channel": "Meta Ads",
+        "metric": "revenue",
+        "actual": 3556.89,
+        "expected": 4667.6857,
+        "z_score": -2.55,
+        "severity": "warning",
+        "description": "REVENUE on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2026-05-05",
+        "channel": "Google Ads",
+        "metric": "revenue",
+        "actual": 10828.16,
+        "expected": 8958.7214,
+        "z_score": 2.86,
+        "severity": "warning",
+        "description": "REVENUE on Google Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-04-25",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.0398,
+        "expected": 0.0311,
+        "z_score": 2.51,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-04-15",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.0217,
+        "expected": 0.0324,
+        "z_score": -2.85,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2026-04-05",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.0413,
+        "expected": 0.0323,
+        "z_score": 2.54,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-04-04",
+        "channel": "Google Ads",
+        "metric": "ctr",
+        "actual": 0.0219,
+        "expected": 0.0314,
+        "z_score": -2.65,
+        "severity": "warning",
+        "description": "CTR on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2026-03-15",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 4.0409,
+        "expected": 4.6061,
+        "z_score": -2.69,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2026-03-02",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2837.72,
+        "expected": 2071.395,
+        "z_score": 3.4,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-03-02",
+        "channel": "Microsoft Ads",
+        "metric": "roas",
+        "actual": 6.0706,
+        "expected": 5.4095,
+        "z_score": 2.55,
+        "severity": "warning",
+        "description": "ROAS on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-02-23",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2657.75,
+        "expected": 2030.0768,
+        "z_score": 3.32,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-02-23",
+        "channel": "Microsoft Ads",
+        "metric": "spend",
+        "actual": 465.22,
+        "expected": 374.2782,
+        "z_score": 2.71,
+        "severity": "warning",
+        "description": "SPEND on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-02-19",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 3.4132,
+        "expected": 3.0405,
+        "z_score": 2.82,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-02-04",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2446.99,
+        "expected": 1894.7768,
+        "z_score": 3.11,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-02-03",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.042,
+        "expected": 0.0302,
+        "z_score": 2.9,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2026-01-31",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 5.0149,
+        "expected": 4.5219,
+        "z_score": 2.53,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-12-21",
+        "channel": "Google Ads",
+        "metric": "revenue",
+        "actual": 4748.54,
+        "expected": 8246.8725,
+        "z_score": -3.78,
+        "severity": "critical",
+        "description": "REVENUE on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-21",
+        "channel": "Google Ads",
+        "metric": "spend",
+        "actual": 1146.44,
+        "expected": 1792.8775,
+        "z_score": -3.32,
+        "severity": "warning",
+        "description": "SPEND on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-21",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 1511.4,
+        "expected": 2167.2643,
+        "z_score": -2.6,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-21",
+        "channel": "Microsoft Ads",
+        "metric": "spend",
+        "actual": 247.73,
+        "expected": 397.9275,
+        "z_score": -3.38,
+        "severity": "warning",
+        "description": "SPEND on Microsoft Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-20",
+        "channel": "Google Ads",
+        "metric": "revenue",
+        "actual": 5346.1,
+        "expected": 8288.2796,
+        "z_score": -3.63,
+        "severity": "critical",
+        "description": "REVENUE on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-20",
+        "channel": "Google Ads",
+        "metric": "spend",
+        "actual": 1167.83,
+        "expected": 1804.1518,
+        "z_score": -3.88,
+        "severity": "critical",
+        "description": "SPEND on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-20",
+        "channel": "Meta Ads",
+        "metric": "revenue",
+        "actual": 2757.31,
+        "expected": 4291.4664,
+        "z_score": -2.92,
+        "severity": "warning",
+        "description": "REVENUE on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-20",
+        "channel": "Meta Ads",
+        "metric": "spend",
+        "actual": 959.04,
+        "expected": 1443.8089,
+        "z_score": -3.36,
+        "severity": "warning",
+        "description": "SPEND on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-20",
+        "channel": "Microsoft Ads",
+        "metric": "spend",
+        "actual": 276.79,
+        "expected": 401.9082,
+        "z_score": -3.33,
+        "severity": "warning",
+        "description": "SPEND on Microsoft Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-16",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.0217,
+        "expected": 0.0324,
+        "z_score": -2.85,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-12-06",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.0413,
+        "expected": 0.0323,
+        "z_score": 2.53,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-12-05",
+        "channel": "Google Ads",
+        "metric": "ctr",
+        "actual": 0.0219,
+        "expected": 0.0314,
+        "z_score": -2.65,
+        "severity": "warning",
+        "description": "CTR on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-11-15",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 4.0409,
+        "expected": 4.6061,
+        "z_score": -2.69,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-11-10",
+        "channel": "Microsoft Ads",
+        "metric": "spend",
+        "actual": 442.69,
+        "expected": 366.4946,
+        "z_score": 2.6,
+        "severity": "warning",
+        "description": "SPEND on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-11-02",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2634.55,
+        "expected": 1903.1714,
+        "z_score": 3.49,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-11-02",
+        "channel": "Microsoft Ads",
+        "metric": "roas",
+        "actual": 6.0705,
+        "expected": 5.4096,
+        "z_score": 2.55,
+        "severity": "warning",
+        "description": "ROAS on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-26",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2454.96,
+        "expected": 1855.3986,
+        "z_score": 3.46,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-26",
+        "channel": "Microsoft Ads",
+        "metric": "spend",
+        "actual": 429.72,
+        "expected": 342.1171,
+        "z_score": 2.8,
+        "severity": "warning",
+        "description": "SPEND on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-22",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 3.4132,
+        "expected": 3.0405,
+        "z_score": 2.82,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-07",
+        "channel": "Microsoft Ads",
+        "metric": "revenue",
+        "actual": 2229.02,
+        "expected": 1707.7654,
+        "z_score": 3.2,
+        "severity": "warning",
+        "description": "REVENUE on Microsoft Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-06",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "actual": 0.042,
+        "expected": 0.0302,
+        "z_score": 2.9,
+        "severity": "warning",
+        "description": "CTR on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-10-03",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "actual": 5.0149,
+        "expected": 4.5219,
+        "z_score": 2.53,
+        "severity": "warning",
+        "description": "ROAS on Google Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-09-16",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 2.6639,
+        "expected": 3.0113,
+        "z_score": -2.57,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-09-04",
+        "channel": "Meta Ads",
+        "metric": "revenue",
+        "actual": 3669.59,
+        "expected": 2905.5592,
+        "z_score": 2.6,
+        "severity": "warning",
+        "description": "REVENUE on Meta Ads was above its 28-day expected level."
+      },
+      {
+        "date": "2025-09-03",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "actual": 2.727,
+        "expected": 2.9694,
+        "z_score": -3.16,
+        "severity": "warning",
+        "description": "ROAS on Meta Ads was below its 28-day expected level."
+      },
+      {
+        "date": "2025-09-02",
+        "channel": "Google Ads",
+        "metric": "revenue",
+        "actual": 7038.86,
+        "expected": 5425.2955,
+        "z_score": 2.73,
+        "severity": "warning",
+        "description": "REVENUE on Google Ads was above its 28-day expected level."
+      }
+    ],
+    "trendBreaks": [
+      {
+        "date": "2026-06-16",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 1.52
+      },
+      {
+        "date": "2026-06-04",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -0.64
+      },
+      {
+        "date": "2026-06-03",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 1.01
+      },
+      {
+        "date": "2026-06-02",
+        "channel": "Google Ads",
+        "direction": "down",
+        "magnitude_pct": -0.93
+      },
+      {
+        "date": "2026-05-27",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 2.65
+      },
+      {
+        "date": "2026-05-21",
+        "channel": "Meta Ads",
+        "direction": "down",
+        "magnitude_pct": -1.15
+      },
+      {
+        "date": "2026-05-19",
+        "channel": "Google Ads",
+        "direction": "down",
+        "magnitude_pct": -1.34
+      },
+      {
+        "date": "2026-05-14",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -0.35
+      },
+      {
+        "date": "2026-05-08",
+        "channel": "Meta Ads",
+        "direction": "down",
+        "magnitude_pct": -0.39
+      },
+      {
+        "date": "2026-05-06",
+        "channel": "Google Ads",
+        "direction": "down",
+        "magnitude_pct": -1.76
+      },
+      {
+        "date": "2026-05-01",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 3.43
+      },
+      {
+        "date": "2026-04-29",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 4.18
+      },
+      {
+        "date": "2026-04-28",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 2.27
+      },
+      {
+        "date": "2026-04-23",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 3.72
+      },
+      {
+        "date": "2026-04-16",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 4.92
+      },
+      {
+        "date": "2026-04-10",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 3.06
+      },
+      {
+        "date": "2026-04-03",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -4.04
+      },
+      {
+        "date": "2026-04-01",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 4.85
+      },
+      {
+        "date": "2026-01-25",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 8.82
+      },
+      {
+        "date": "2026-01-17",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -3.97
+      },
+      {
+        "date": "2026-01-10",
+        "channel": "Google Ads",
+        "direction": "down",
+        "magnitude_pct": -0.12
+      },
+      {
+        "date": "2026-01-04",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 9.28
+      },
+      {
+        "date": "2025-12-27",
+        "channel": "Meta Ads",
+        "direction": "down",
+        "magnitude_pct": -14.09
+      },
+      {
+        "date": "2025-12-27",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -12.39
+      },
+      {
+        "date": "2025-12-24",
+        "channel": "Google Ads",
+        "direction": "down",
+        "magnitude_pct": -16.53
+      },
+      {
+        "date": "2025-10-04",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 2.95
+      },
+      {
+        "date": "2025-09-26",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 7.61
+      },
+      {
+        "date": "2025-09-21",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -1.39
+      },
+      {
+        "date": "2025-09-19",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 2.27
+      },
+      {
+        "date": "2025-09-19",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 8.64
+      },
+      {
+        "date": "2025-09-13",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 1.29
+      },
+      {
+        "date": "2025-09-12",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 0.71
+      },
+      {
+        "date": "2025-09-11",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 4.99
+      },
+      {
+        "date": "2025-09-05",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 7.43
+      },
+      {
+        "date": "2025-09-05",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 11.5
+      },
+      {
+        "date": "2025-09-03",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 10.81
+      },
+      {
+        "date": "2025-08-30",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 0.94
+      },
+      {
+        "date": "2025-08-30",
+        "channel": "Microsoft Ads",
+        "direction": "up",
+        "magnitude_pct": 4.33
+      },
+      {
+        "date": "2025-08-29",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 13.67
+      },
+      {
+        "date": "2025-08-26",
+        "channel": "Microsoft Ads",
+        "direction": "down",
+        "magnitude_pct": -0.32
+      },
+      {
+        "date": "2025-08-25",
+        "channel": "Meta Ads",
+        "direction": "up",
+        "magnitude_pct": 18.75
+      },
+      {
+        "date": "2025-08-24",
+        "channel": "Google Ads",
+        "direction": "up",
+        "magnitude_pct": 18.29
+      }
+    ],
+    "driverEvidence": [
+      {
+        "channel": "Google Ads",
+        "observations": 299,
+        "spendRevenueDeltaCorrelation": 0.865,
+        "channelRevenueDeltaCorrelation": 0.846,
+        "laggedRevenueDeltaCorrelation": -0.135,
+        "direction": "positive",
+        "strength": "strong",
+        "interpretation": "Strong positive association between spend changes and revenue changes; use as hypothesis evidence, not proof of incrementality."
+      },
+      {
+        "channel": "Meta Ads",
+        "observations": 299,
+        "spendRevenueDeltaCorrelation": 0.744,
+        "channelRevenueDeltaCorrelation": 0.868,
+        "laggedRevenueDeltaCorrelation": -0.025,
+        "direction": "positive",
+        "strength": "strong",
+        "interpretation": "Strong positive association between spend changes and revenue changes; use as hypothesis evidence, not proof of incrementality."
+      },
+      {
+        "channel": "Microsoft Ads",
+        "observations": 299,
+        "spendRevenueDeltaCorrelation": 0.609,
+        "channelRevenueDeltaCorrelation": 0.855,
+        "laggedRevenueDeltaCorrelation": -0.032,
+        "direction": "positive",
+        "strength": "strong",
+        "interpretation": "Strong positive association between spend changes and revenue changes; use as hypothesis evidence, not proof of incrementality."
+      }
+    ],
+    "causalEstimates": [
+      {
+        "date": "2026-05-10",
+        "channel": "Meta Ads",
+        "metric": "revenue",
+        "method": "difference_in_differences",
+        "interventionDetected": false,
+        "statisticallySupported": false,
+        "powerCheckPassed": false,
+        "lowPowerReason": "p-value 0.202 exceeds 0.15; 95% confidence interval crosses zero",
+        "preWindowDays": 14,
+        "postWindowDays": 14,
+        "incrementalRevenue": -2077.45,
+        "lowerRevenue": -5163.53,
+        "upperRevenue": 812.42,
+        "roasEffect": -0.24,
+        "parallelTrendPct": 0.15,
+        "parallelTrendPassed": true,
+        "ciMethod": "bootstrap",
+        "bootstrapIterations": 500,
+        "effectStandardError": 1629.67,
+        "tStatistic": -1.275,
+        "pValue": 0.2024,
+        "effectStrength": 1.017,
+        "effectDirection": "negative",
+        "confidence": "low",
+        "reasoningSignals": {
+          "direction": "negative",
+          "p_value": 0.2024,
+          "ci_crosses_zero": true,
+          "power_check_passed": false,
+          "sample_size": 28,
+          "effect_strength": 1.017,
+          "confidence_basis": "p-value 0.202 exceeds 0.15; 95% confidence interval crosses zero"
+        },
+        "interpretation": "Estimated incremental effect for Meta Ads: $-2,077 (95% CI $-5,164 to $812); t=-1.27, p=0.202; parallel-trends check passed (0.1% pre-trend gap); observational difference-in-differences, low-power directional diagnostic only; not proof of incrementality."
+      },
+      {
+        "date": "2026-06-08",
+        "channel": "Meta Ads",
+        "metric": "roas",
+        "method": "difference_in_differences",
+        "interventionDetected": false,
+        "statisticallySupported": false,
+        "powerCheckPassed": false,
+        "lowPowerReason": "p-value 0.179 exceeds 0.15; 95% confidence interval crosses zero",
+        "preWindowDays": 14,
+        "postWindowDays": 10,
+        "incrementalRevenue": 2237.68,
+        "lowerRevenue": -1104.63,
+        "upperRevenue": 5399.78,
+        "roasEffect": 0.16,
+        "parallelTrendPct": 0.35,
+        "parallelTrendPassed": true,
+        "ciMethod": "bootstrap",
+        "bootstrapIterations": 500,
+        "effectStandardError": 1666.06,
+        "tStatistic": 1.343,
+        "pValue": 0.1792,
+        "effectStrength": 0.787,
+        "effectDirection": "positive",
+        "confidence": "low",
+        "reasoningSignals": {
+          "direction": "positive",
+          "p_value": 0.1792,
+          "ci_crosses_zero": true,
+          "power_check_passed": false,
+          "sample_size": 24,
+          "effect_strength": 0.787,
+          "confidence_basis": "p-value 0.179 exceeds 0.15; 95% confidence interval crosses zero"
+        },
+        "interpretation": "Estimated incremental effect for Meta Ads: $2,238 (95% CI $-1,105 to $5,400); t=1.34, p=0.179; parallel-trends check passed (0.4% pre-trend gap); observational difference-in-differences, low-power directional diagnostic only; not proof of incrementality."
+      },
+      {
+        "date": "2026-04-25",
+        "channel": "Meta Ads",
+        "metric": "ctr",
+        "method": "difference_in_differences",
+        "interventionDetected": false,
+        "statisticallySupported": false,
+        "powerCheckPassed": false,
+        "lowPowerReason": "p-value 0.290 exceeds 0.15; 95% confidence interval crosses zero",
+        "preWindowDays": 14,
+        "postWindowDays": 14,
+        "incrementalRevenue": 1909.36,
+        "lowerRevenue": -1355.55,
+        "upperRevenue": 5246.69,
+        "roasEffect": 0.17,
+        "parallelTrendPct": 0.67,
+        "parallelTrendPassed": true,
+        "ciMethod": "bootstrap",
+        "bootstrapIterations": 500,
+        "effectStandardError": 1803.88,
+        "tStatistic": 1.058,
+        "pValue": 0.2898,
+        "effectStrength": 0.752,
+        "effectDirection": "positive",
+        "confidence": "low",
+        "reasoningSignals": {
+          "direction": "positive",
+          "p_value": 0.2898,
+          "ci_crosses_zero": true,
+          "power_check_passed": false,
+          "sample_size": 28,
+          "effect_strength": 0.752,
+          "confidence_basis": "p-value 0.290 exceeds 0.15; 95% confidence interval crosses zero"
+        },
+        "interpretation": "Estimated incremental effect for Meta Ads: $1,909 (95% CI $-1,356 to $5,247); t=1.06, p=0.290; parallel-trends check passed (0.7% pre-trend gap); observational difference-in-differences, low-power directional diagnostic only; not proof of incrementality."
+      },
+      {
+        "date": "2026-05-16",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "method": "difference_in_differences",
+        "interventionDetected": false,
+        "statisticallySupported": false,
+        "powerCheckPassed": false,
+        "lowPowerReason": "p-value 0.300 exceeds 0.15; 95% confidence interval crosses zero",
+        "preWindowDays": 14,
+        "postWindowDays": 14,
+        "incrementalRevenue": -3005.7,
+        "lowerRevenue": -8441.57,
+        "upperRevenue": 2526.42,
+        "roasEffect": 0.03,
+        "parallelTrendPct": 0.16,
+        "parallelTrendPassed": true,
+        "ciMethod": "bootstrap",
+        "bootstrapIterations": 500,
+        "effectStandardError": 2897.29,
+        "tStatistic": -1.037,
+        "pValue": 0.2995,
+        "effectStrength": 0.727,
+        "effectDirection": "negative",
+        "confidence": "low",
+        "reasoningSignals": {
+          "direction": "negative",
+          "p_value": 0.2995,
+          "ci_crosses_zero": true,
+          "power_check_passed": false,
+          "sample_size": 28,
+          "effect_strength": 0.727,
+          "confidence_basis": "p-value 0.300 exceeds 0.15; 95% confidence interval crosses zero"
+        },
+        "interpretation": "Estimated incremental effect for Google Ads: $-3,006 (95% CI $-8,442 to $2,526); t=-1.04, p=0.300; parallel-trends check passed (0.2% pre-trend gap); observational difference-in-differences, low-power directional diagnostic only; not proof of incrementality."
+      },
+      {
+        "date": "2026-06-11",
+        "channel": "Google Ads",
+        "metric": "roas",
+        "method": "difference_in_differences",
+        "interventionDetected": false,
+        "statisticallySupported": false,
+        "powerCheckPassed": false,
+        "lowPowerReason": "minimum sample check failed: pre=14, post=7, required=10; p-value 0.185 exceeds 0.15; 95% confidence interval crosses zero",
+        "preWindowDays": 14,
+        "postWindowDays": 7,
+        "incrementalRevenue": -2891.64,
+        "lowerRevenue": -6305.85,
+        "upperRevenue": 1191.75,
+        "roasEffect": -0.23,
+        "parallelTrendPct": 0.52,
+        "parallelTrendPassed": true,
+        "ciMethod": "bootstrap",
+        "bootstrapIterations": 500,
+        "effectStandardError": 2182.53,
+        "tStatistic": -1.325,
+        "pValue": 0.1852,
+        "effectStrength": 0.54,
+        "effectDirection": "negative",
+        "confidence": "low",
+        "reasoningSignals": {
+          "direction": "negative",
+          "p_value": 0.1852,
+          "ci_crosses_zero": true,
+          "power_check_passed": false,
+          "sample_size": 21,
+          "effect_strength": 0.54,
+          "confidence_basis": "minimum sample check failed: pre=14, post=7, required=10; p-value 0.185 exceeds 0.15; 95% confidence interval crosses zero"
+        },
+        "interpretation": "Estimated incremental effect for Google Ads: $-2,892 (95% CI $-6,306 to $1,192); t=-1.32, p=0.185; parallel-trends check passed (0.5% pre-trend gap); observational difference-in-differences, low-power directional diagnostic only; not proof of incrementality."
+      }
+    ],
+    "validation": {
+      "totalRows": 2400,
+      "validRows": 2400,
+      "issueCount": 0,
+      "issueTypes": []
+    }
+  },
+  "response_text": "{\n  \"executiveSummary\": \"Total revenue stands at $4,170,596.49 against a total spend of $1,027,759.35, yielding an average ROAS of 4.058, while the 30-day revenue forecast is projected at $474,553.84 with revenue trending down by 1.2%. Microsoft Ads leads channel efficiency with a 5.4407 ROAS on $113,521.54 spend, whereas Meta Ads underperforms at a 3.0003 ROAS on $407,727.88 spend. Strategic budget reallocations from Meta Ads to Microsoft Ads and Google Ads are required to stabilize efficiency and mitigate ongoing revenue trend contraction.\",\n  \"revenueDrivers\": [\n    {\n      \"title\": \"Google Ads Core Demand Capture\",\n      \"detail\": \"Google Ads generated $2,329,653.06 in revenue with a 4.5994 ROAS, driven by strong spend-revenue delta correlation of 0.865 which indicates efficient incremental demand scaling.\",\n      \"metric\": \"ROAS 4.5994\"\n    },\n    {\n      \"title\": \"Microsoft Ads Efficiency Outperformance\",\n      \"detail\": \"Microsoft Ads delivered $617,635.53 in revenue on $113,521.54 spend, achieving a peak ROAS of 5.4407 because of lower auction competition and high conversion efficiency.\",\n      \"metric\": \"ROAS 5.4407\"\n    },\n    {\n      \"title\": \"Meta Ads Scaling Drag\",\n      \"detail\": \"Meta Ads underperformed with a 3.0003 ROAS on $407,727.88 spend, dragging down blended efficiency because of high creative saturation and rising acquisition costs.\",\n      \"metric\": \"ROAS 3.0003\"\n    }\n  ],\n  \"channelPerformance\": [\n    {\n      \"channel\": \"Google Ads\",\n      \"verdict\": \"on_track\",\n      \"insight\": \"Google Ads captured 49.28% of total budget ($506,509.93 spend) and produced $2,329,653.06 in revenue at a 4.5994 ROAS, supported by strong shopping and brand search campaigns.\",\n      \"recommendation\": \"Maintain current budget share while optimizing low-performing shopping segments to protect blended ROAS.\"\n    },\n    {\n      \"channel\": \"Meta Ads\",\n      \"verdict\": \"underperforming\",\n      \"insight\": \"Meta Ads accounted for 39.67% of budget ($407,727.88 spend) but yielded only $1,223,307.90 in revenue at a 3.0003 ROAS, with multiple negative anomaly flags.\",\n      \"recommendation\": \"Reallocate 5 percentage points of budget to Microsoft Ads and Google Ads to improve overall portfolio return.\"\n    },\n    {\n      \"channel\": \"Microsoft Ads\",\n      \"verdict\": \"outperforming\",\n      \"insight\": \"Microsoft Ads delivered $617,635.53 in revenue on $113,521.54 spend, representing an 11.05% budget share and an exceptional 5.4407 ROAS.\",\n      \"recommendation\": \"Increase budget share to 16.05% to capture high-intent search volume without hitting diminishing returns.\"\n    }\n  ],\n  \"campaignPerformance\": {\n    \"top\": [\n      {\n        \"name\": \"Shopping Best Sellers\",\n        \"channel\": \"Google Ads\",\n        \"insight\": \"Generated $823,638.46 in revenue on $192,494.68 spend with a 4.2788 ROAS, acting as the primary volume driver for Google Ads.\"\n      },\n      {\n        \"name\": \"Brand Search\",\n        \"channel\": \"Google Ads\",\n        \"insight\": \"Captured $774,143.68 in revenue on $144,285.42 spend, achieving a high 5.3654 ROAS due to strong branded query intent.\"\n      },\n      {\n        \"name\": \"Generic Search\",\n        \"channel\": \"Google Ads\",\n        \"insight\": \"Delivered $731,870.92 in revenue on $169,729.83 spend with a 4.312 ROAS, successfully acquiring new non-brand customers.\"\n      }\n    ],\n    \"bottom\": [\n      {\n        \"name\": \"Cart Retargeting\",\n        \"channel\": \"Meta Ads\",\n        \"issue\": \"Delivered $409,842.52 in revenue on $137,061.64 spend at a low 2.9902 ROAS, indicating audience exhaustion.\",\n        \"action\": \"Reduce frequency caps and refresh creative assets to restore engagement.\"\n      },\n      {\n        \"name\": \"Lookalike Prospecting\",\n        \"channel\": \"Meta Ads\",\n        \"issue\": \"Produced $354,597.99 in revenue on $118,077.29 spend with a 3.0031 ROAS, lagging behind search efficiency.\",\n        \"action\": \"Scale back prospecting budget and reallocate funds to Microsoft Ads.\"\n      },\n      {\n        \"name\": \"Advantage Shopping\",\n        \"channel\": \"Meta Ads\",\n        \"issue\": \"Generated $458,867.39 in revenue on $152,588.95 spend at a 3.0072 ROAS, showing limited incremental lift.\",\n        \"action\": \"Implement stricter ROAS guardrails within automated campaign settings.\"\n      }\n    ]\n  },\n  \"budgetAllocation\": [\n    {\n      \"channel\": \"Google Ads\",\n      \"currentSharePct\": 49.28,\n      \"recommendedSharePct\": 49.28,\n      \"rationale\": \"Google Ads maintains a healthy 4.5994 ROAS and strong demand capture capability across $2,329,653.06 in revenue.\",\n      \"expectedImpact\": \"Stable revenue generation and consistent customer acquisition.\"\n    },\n    {\n      \"channel\": \"Meta Ads\",\n      \"currentSharePct\": 39.67,\n      \"recommendedSharePct\": 34.67,\n      \"rationale\": \"Meta Ads exhibits lower efficiency at a 3.0003 ROAS and negative DiD causal estimates, indicating diminishing returns at current spend levels.\",\n      \"expectedImpact\": \"Reduced wasted ad spend and improved blended ROAS.\"\n    },\n    {\n      \"channel\": \"Microsoft Ads\",\n      \"currentSharePct\": 11.05,\n      \"recommendedSharePct\": 16.05,\n      \"rationale\": \"Microsoft Ads delivers the highest channel ROAS at 5.4407 with strong positive correlation to revenue growth.\",\n      \"expectedImpact\": \"Incremental revenue growth and higher overall portfolio efficiency.\"\n    }\n  ],\n  \"risks\": [\n    {\n      \"title\": \"Meta Ads ROAS Contraction\",\n      \"severity\": \"high\",\n      \"description\": \"Meta Ads operates at a 3.0003 ROAS with negative causal effect estimates (e.g., -$2,077 incremental revenue on 2026-05-10), signaling potential creative fatigue.\",\n      \"mitigation\": \"Rotate ad creatives weekly and enforce strict CPA caps.\"\n    },\n    {\n      \"title\": \"Revenue Trend Erosion\",\n      \"severity\": \"medium\",\n      \"description\": \"Overall revenue is trending down by 1.2% while spend trends down by 0.74%, threatening the 30-day forecast of $474,553.84.\",\n      \"mitigation\": \"Shift budget into outperforming search channels to capture high-intent demand.\"\n    }\n  ],\n  \"growthOpportunities\": [\n    {\n      \"title\": \"Microsoft Ads Scale Expansion\",\n      \"description\": \"Increase Microsoft Ads budget share from 11.05% to 16.05% to capitalize on its 5.4407 ROAS and strong revenue delta correlation of 0.855.\",\n      \"expectedImpact\": \"Estimated incremental revenue increase of $45,000 monthly.\",\n      \"effort\": \"low\"\n    },\n    {\n      \"title\": \"Google Shopping Optimization\",\n      \"description\": \"Refine product feed attributes and bid strategies within the $823,638.46 Shopping Best Sellers campaign.\",\n      \"expectedImpact\": \"Improve Google Ads ROAS from 4.5994 toward 5.0.\",\n      \"effort\": \"medium\"\n    }\n  ],\n  \"actionPlan\": [\n    {\n      \"priority\": \"high\",\n      \"timeline\": \"Next 7 days\",\n      \"owner\": \"Growth Strategist\",\n      \"action\": \"Reallocate 5% budget share from Meta Ads to Microsoft Ads.\",\n      \"kpi\": \"Blended ROAS increase from 4.058 to 4.15\"\n    },\n    {\n      \"priority\": \"medium\",\n      \"timeline\": \"Next 14 days\",\n      \"owner\": \"Paid Social Lead\",\n      \"action\": \"Refresh creative assets across all Meta Ads campaigns to counteract fatigue.\",\n      \"kpi\": \"Meta Ads ROAS improvement above 3.15\"\n    },\n    {\n      \"priority\": \"medium\",\n      \"timeline\": \"Next 30 days\",\n      \"owner\": \"Search Lead\",\n      \"action\": \"Scale Microsoft Ads budget by 5 percentage points while monitoring CPA.\",\n      \"kpi\": \"Microsoft Ads ROAS maintenance above 5.2\"\n    }\n  ],\n  \"causalHypotheses\": [\n    {\n      \"rank\": 1,\n      \"title\": \"Meta Ads Creative Saturation\",\n      \"confidence\": \"medium\",\n      \"hypothesis\": \"Meta Ads ROAS is constrained at 3.0003 because of audience creative fatigue, consistent with negative DiD estimates on 2026-05-10 ($ -2,077 incremental revenue, p=0.202) rather than structural market downturns.\",\n      \"supportingEvidence\": [\n        \"Meta Ads ROAS is 3.0003 across $407,727.88 spend\",\n        \"DiD estimate on 2026-05-10 shows negative incremental revenue of -$2,077 with t=-1.27\"\n      ],\n      \"contradictingEvidence\": [\n        \"Positive DiD estimate on 2026-06-08 showing $2,238 incremental revenue\",\n        \"Strong channel revenue delta correlation of 0.868\"\n      ],\n      \"recommendedTest\": \"A/B test fresh UGC creative variations against current top-performing ads with a 20% budget reallocation.\"\n    },\n    {\n      \"rank\": 2,\n      \"title\": \"Microsoft Ads Underspend Opportunity\",\n      \"confidence\": \"high\",\n      \"hypothesis\": \"Microsoft Ads ROAS remains high at 5.4407 because the channel is under-budgeted at 11.05% share, allowing highly efficient capture of high-intent search demand.\",\n      \"supportingEvidence\": [\n        \"Microsoft Ads achieved 5.4407 ROAS on $113,521.54 spend\",\n        \"Strong spend-revenue delta correlation of 0.609 and channel correlation of 0.855\"\n      ],\n      \"contradictingEvidence\": [\n        \"Total market search volume is smaller than Google Ads\",\n        \"Potential diminishing returns if spend is scaled too rapidly\"\n      ],\n      \"recommendedTest\": \"Step up Microsoft Ads budget by 2% increments weekly while monitoring marginal ROAS.\"\n    }\n  ],\n  \"llmHypothesisRanking\": [\n    {\n      \"rank\": 1,\n      \"hypothesis\": \"creative fatigue\",\n      \"confidence\": \"medium\",\n      \"confidenceScore\": 0.72,\n      \"supportingEvidence\": [\n        \"Meta Ads ROAS is stagnant at 3.0003\",\n        \"DiD analysis on 2026-05-10 indicates negative effect of -$2,077 (p=0.202)\"\n      ],\n      \"contradictingEvidence\": [\n        \"CTR anomalies show occasional spikes above expected levels\"\n      ],\n      \"recommendedValidation\": \"Deploy new creative variations and measure CTR and ROAS changes over a 14-day window.\",\n      \"rationale\": \"High spend with flat ROAS and negative DiD causal estimates point directly to creative fatigue in Meta Ads.\"\n    },\n    {\n      \"rank\": 2,\n      \"hypothesis\": \"budget shift\",\n      \"confidence\": \"high\",\n      \"confidenceScore\": 0.85,\n      \"supportingEvidence\": [\n        \"Microsoft Ads achieves 5.4407 ROAS while holding only 11.05% budget share\",\n        \"",
+  "response_json": {
+    "executiveSummary": "Total revenue stands at $4,170,596.49 against a total spend of $1,027,759.35, yielding an average ROAS of 4.058, while the 30-day revenue forecast is projected at $474,553.84 with revenue trending down by 1.2%. Microsoft Ads leads channel efficiency with a 5.4407 ROAS on $113,521.54 spend, whereas Meta Ads underperforms at a 3.0003 ROAS on $407,727.88 spend. Strategic budget reallocations from Meta Ads to Microsoft Ads and Google Ads are required to stabilize efficiency and mitigate ongoing revenue trend contraction.",
+    "revenueDrivers": [
+      {
+        "title": "Google Ads Core Demand Capture",
+        "detail": "Google Ads generated $2,329,653.06 in revenue with a 4.5994 ROAS, driven by strong spend-revenue delta correlation of 0.865 which indicates efficient incremental demand scaling.",
+        "metric": "ROAS 4.5994"
+      },
+      {
+        "title": "Microsoft Ads Efficiency Outperformance",
+        "detail": "Microsoft Ads delivered $617,635.53 in revenue on $113,521.54 spend, achieving a peak ROAS of 5.4407 because of lower auction competition and high conversion efficiency.",
+        "metric": "ROAS 5.4407"
+      },
+      {
+        "title": "Meta Ads Scaling Drag",
+        "detail": "Meta Ads underperformed with a 3.0003 ROAS on $407,727.88 spend, dragging down blended efficiency because of high creative saturation and rising acquisition costs.",
+        "metric": "ROAS 3.0003"
+      }
+    ],
+    "channelPerformance": [
+      {
+        "channel": "Google Ads",
+        "verdict": "on_track",
+        "insight": "Google Ads captured 49.28% of total budget ($506,509.93 spend) and produced $2,329,653.06 in revenue at a 4.5994 ROAS, supported by strong shopping and brand search campaigns.",
+        "recommendation": "Maintain current budget share while optimizing low-performing shopping segments to protect blended ROAS."
+      },
+      {
+        "channel": "Meta Ads",
+        "verdict": "underperforming",
+        "insight": "Meta Ads accounted for 39.67% of budget ($407,727.88 spend) but yielded only $1,223,307.90 in revenue at a 3.0003 ROAS, with multiple negative anomaly flags.",
+        "recommendation": "Reallocate 5 percentage points of budget to Microsoft Ads and Google Ads to improve overall portfolio return."
+      },
+      {
+        "channel": "Microsoft Ads",
+        "verdict": "outperforming",
+        "insight": "Microsoft Ads delivered $617,635.53 in revenue on $113,521.54 spend, representing an 11.05% budget share and an exceptional 5.4407 ROAS.",
+        "recommendation": "Increase budget share to 16.05% to capture high-intent search volume without hitting diminishing returns."
+      }
+    ],
+    "campaignPerformance": {
+      "top": [
+        {
+          "name": "Shopping Best Sellers",
+          "channel": "Google Ads",
+          "insight": "Generated $823,638.46 in revenue on $192,494.68 spend with a 4.2788 ROAS, acting as the primary volume driver for Google Ads."
+        },
+        {
+          "name": "Brand Search",
+          "channel": "Google Ads",
+          "insight": "Captured $774,143.68 in revenue on $144,285.42 spend, achieving a high 5.3654 ROAS due to strong branded query intent."
+        },
+        {
+          "name": "Generic Search",
+          "channel": "Google Ads",
+          "insight": "Delivered $731,870.92 in revenue on $169,729.83 spend with a 4.312 ROAS, successfully acquiring new non-brand customers."
+        }
+      ],
+      "bottom": [
+        {
+          "name": "Cart Retargeting",
+          "channel": "Meta Ads",
+          "issue": "Delivered $409,842.52 in revenue on $137,061.64 spend at a low 2.9902 ROAS, indicating audience exhaustion.",
+          "action": "Reduce frequency caps and refresh creative assets to restore engagement."
+        },
+        {
+          "name": "Lookalike Prospecting",
+          "channel": "Meta Ads",
+          "issue": "Produced $354,597.99 in revenue on $118,077.29 spend with a 3.0031 ROAS, lagging behind search efficiency.",
+          "action": "Scale back prospecting budget and reallocate funds to Microsoft Ads."
+        },
+        {
+          "name": "Advantage Shopping",
+          "channel": "Meta Ads",
+          "issue": "Generated $458,867.39 in revenue on $152,588.95 spend at a 3.0072 ROAS, showing limited incremental lift.",
+          "action": "Implement stricter ROAS guardrails within automated campaign settings."
+        }
+      ]
+    },
+    "budgetAllocation": [
+      {
+        "channel": "Google Ads",
+        "currentSharePct": 49.28,
+        "recommendedSharePct": 49.28,
+        "rationale": "Google Ads maintains a healthy 4.5994 ROAS and strong demand capture capability across $2,329,653.06 in revenue.",
+        "expectedImpact": "Stable revenue generation and consistent customer acquisition."
+      },
+      {
+        "channel": "Meta Ads",
+        "currentSharePct": 39.67,
+        "recommendedSharePct": 34.67,
+        "rationale": "Meta Ads exhibits lower efficiency at a 3.0003 ROAS and negative DiD causal estimates, indicating diminishing returns at current spend levels.",
+        "expectedImpact": "Reduced wasted ad spend and improved blended ROAS."
+      },
+      {
+        "channel": "Microsoft Ads",
+        "currentSharePct": 11.05,
+        "recommendedSharePct": 16.05,
+        "rationale": "Microsoft Ads delivers the highest channel ROAS at 5.4407 with strong positive correlation to revenue growth.",
+        "expectedImpact": "Incremental revenue growth and higher overall portfolio efficiency."
+      }
+    ],
+    "risks": [
+      {
+        "title": "Meta Ads ROAS Contraction",
+        "severity": "high",
+        "description": "Meta Ads operates at a 3.0003 ROAS with negative causal effect estimates (e.g., -$2,077 incremental revenue on 2026-05-10), signaling potential creative fatigue.",
+        "mitigation": "Rotate ad creatives weekly and enforce strict CPA caps."
+      },
+      {
+        "title": "Revenue Trend Erosion",
+        "severity": "medium",
+        "description": "Overall revenue is trending down by 1.2% while spend trends down by 0.74%, threatening the 30-day forecast of $474,553.84.",
+        "mitigation": "Shift budget into outperforming search channels to capture high-intent demand."
+      }
+    ],
+    "growthOpportunities": [
+      {
+        "title": "Microsoft Ads Scale Expansion",
+        "description": "Increase Microsoft Ads budget share from 11.05% to 16.05% to capitalize on its 5.4407 ROAS and strong revenue delta correlation of 0.855.",
+        "expectedImpact": "Estimated incremental revenue increase of $45,000 monthly.",
+        "effort": "low"
+      },
+      {
+        "title": "Google Shopping Optimization",
+        "description": "Refine product feed attributes and bid strategies within the $823,638.46 Shopping Best Sellers campaign.",
+        "expectedImpact": "Improve Google Ads ROAS from 4.5994 toward 5.0.",
+        "effort": "medium"
+      }
+    ],
+    "actionPlan": [
+      {
+        "priority": "high",
+        "timeline": "Next 7 days",
+        "owner": "Growth Strategist",
+        "action": "Reallocate 5% budget share from Meta Ads to Microsoft Ads.",
+        "kpi": "Blended ROAS increase from 4.058 to 4.15"
+      },
+      {
+        "priority": "medium",
+        "timeline": "Next 14 days",
+        "owner": "Paid Social Lead",
+        "action": "Refresh creative assets across all Meta Ads campaigns to counteract fatigue.",
+        "kpi": "Meta Ads ROAS improvement above 3.15"
+      },
+      {
+        "priority": "medium",
+        "timeline": "Next 30 days",
+        "owner": "Search Lead",
+        "action": "Scale Microsoft Ads budget by 5 percentage points while monitoring CPA.",
+        "kpi": "Microsoft Ads ROAS maintenance above 5.2"
+      }
+    ],
+    "causalHypotheses": [
+      {
+        "rank": 1,
+        "title": "Meta Ads Creative Saturation",
+        "confidence": "medium",
+        "hypothesis": "Meta Ads ROAS is constrained at 3.0003 because of audience creative fatigue, consistent with negative DiD estimates on 2026-05-10 ($ -2,077 incremental revenue, p=0.202) rather than structural market downturns.",
+        "supportingEvidence": [
+          "Meta Ads ROAS is 3.0003 across $407,727.88 spend",
+          "DiD estimate on 2026-05-10 shows negative incremental revenue of -$2,077 with t=-1.27"
+        ],
+        "contradictingEvidence": [
+          "Positive DiD estimate on 2026-06-08 showing $2,238 incremental revenue",
+          "Strong channel revenue delta correlation of 0.868"
+        ],
+        "recommendedTest": "A/B test fresh UGC creative variations against current top-performing ads with a 20% budget reallocation."
+      },
+      {
+        "rank": 2,
+        "title": "Microsoft Ads Underspend Opportunity",
+        "confidence": "high",
+        "hypothesis": "Microsoft Ads ROAS remains high at 5.4407 because the channel is under-budgeted at 11.05% share, allowing highly efficient capture of high-intent search demand.",
+        "supportingEvidence": [
+          "Microsoft Ads achieved 5.4407 ROAS on $113,521.54 spend",
+          "Strong spend-revenue delta correlation of 0.609 and channel correlation of 0.855"
+        ],
+        "contradictingEvidence": [
+          "Total market search volume is smaller than Google Ads",
+          "Potential diminishing returns if spend is scaled too rapidly"
+        ],
+        "recommendedTest": "Step up Microsoft Ads budget by 2% increments weekly while monitoring marginal ROAS."
+      }
+    ],
+    "llmHypothesisRanking": [
+      {
+        "rank": 1,
+        "hypothesis": "creative fatigue",
+        "confidence": "medium",
+        "confidenceScore": 0.72,
+        "supportingEvidence": [
+          "Meta Ads ROAS is stagnant at 3.0003",
+          "DiD analysis on 2026-05-10 indicates negative effect of -$2,077 (p=0.202)"
+        ],
+        "contradictingEvidence": [
+          "CTR anomalies show occasional spikes above expected levels"
+        ],
+        "recommendedValidation": "Deploy new creative variations and measure CTR and ROAS changes over a 14-day window.",
+        "rationale": "High spend with flat ROAS and negative DiD causal estimates point directly to creative fatigue in Meta Ads."
+      },
+      {
+        "rank": 2,
+        "hypothesis": "budget shift",
+        "confidence": "high",
+        "confidenceScore": 0.85,
+        "supportingEvidence": [
+          "Microsoft Ads achieves 5.4407 ROAS while holding only 11.05% budget share",
+          "Evidence reference unavailable."
+        ],
+        "contradictingEvidence": [
+          "A single-day anomaly can be a tracking or data latency artifact.",
+          "The same pattern could be explained by seasonality or campaign edits."
+        ],
+        "recommendedValidation": "Audit platform change history, bids, budgets, and tracking around the anomaly window.",
+        "rationale": "A sharp break is consistent with an external platform or delivery change, but needs operational evidence."
+      }
+    ],
+    "provenance": null
+  },
+  "causal_hypothesis_count": 2,
+  "llm_hypothesis_ranking_count": 2
+}
